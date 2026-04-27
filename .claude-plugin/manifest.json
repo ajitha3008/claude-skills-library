@@ -1,0 +1,15 @@
+{
+  "name": "claude-skills-library",
+  "version": "1.0.0",
+  "description": "Five Claude skills for developer writing workflows — API docs, newsletters, tutorials, READMEs, and release notes.",
+  "skills": [
+    "skills/newsletter-generator",
+    "skills/api-docs-writer",
+    "skills/howto-tutorial-writer",
+    "skills/readme-generator",
+    "skills/release-notes-writer"
+  ],
+  "author": "ajitha3008",
+  "license": "MIT",
+  "repository": "https://github.com/ajitha3008/claude-skills-library"
+}

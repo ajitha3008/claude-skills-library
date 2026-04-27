@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Packaged skill files
+*.skill
+
+# OS
+Thumbs.db
+ehthumbs.db
